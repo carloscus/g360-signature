@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>g360-signature test</title>
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      padding: 40px;
+      background: #f5f5f5;
+    }
+    .test-section {
+      margin: 30px 0;
+      padding: 20px;
+      background: white;
+      border-radius: 8px;
+    }
+    .test-section h3 {
+      margin: 0 0 15px 0;
+      font-size: 14px;
+      color: #666;
+    }
+    .dark-mode {
+      background: #1a1a2e;
+      color: #eee;
+    }
+  </style>
+</head>
+<body>
+  <h1>g360-signature test</h1>
+
+  <div class="test-section">
+    <h3>mode="own"</h3>
+    <g360-signature mode="own"></g360-signature>
+  </div>
+
+  <div class="test-section">
+    <h3>mode="powered"</h3>
+    <g360-signature mode="powered"></g360-signature>
+  </div>
+
+  <div class="test-section">
+    <h3>mode="powered" con versión</h3>
+    <g360-signature mode="powered" version="3.1"></g360-signature>
+  </div>
+
+  <div class="test-section">
+    <h3>varios juntos</h3>
+    <g360-signature mode="own"></g360-signature>
+    &nbsp;|&nbsp;
+    <g360-signature mode="powered"></g360-signature>
+    &nbsp;|&nbsp;
+    <g360-signature mode="powered" version="2.0.0"></g360-signature>
+  </div>
+
+  <div class="test-section dark-mode">
+    <h3>dark mode (auto)</h3>
+    <g360-signature mode="own"></g360-signature>
+    &nbsp;|&nbsp;
+    <g360-signature mode="powered" version="3.1"></g360-signature>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>
