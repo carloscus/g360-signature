@@ -1,0 +1,49 @@
+{
+  "name": "g360-signature",
+  "version": "1.1.0",
+  "description": "Web component nativo agnóstico de frameworks para branding G360 - Isotipo (3 puntos + chevron) con soporte dark/light mode",
+  "main": "index.js",
+  "module": "index.js",
+  "types": "index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./index.js",
+      "require": "./index.js",
+      "types": "./index.d.ts"
+    },
+    "./flet": "./g360_flet/g360_signature.py"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "g360_flet/"
+  ],
+  "keywords": [
+    "web-component",
+    "g360",
+    "branding",
+    "isotype",
+    "shadow-dom",
+    "custom-elements",
+    "flet",
+    "flutter",
+    "crm"
+  ],
+  "author": "Carlos Cusi",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/carloscus/g360-signature.git"
+  },
+  "homepage": "https://github.com/carloscus/g360-signature#readme",
+  "bugs": {
+    "url": "https://github.com/carloscus/g360-signature/issues"
+  },
+  "scripts": {
+    "test": "echo \"Open test.html in browser with a local server\" && npx serve .",
+    "dev": "npx serve ."
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
