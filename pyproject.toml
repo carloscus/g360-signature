@@ -2,7 +2,7 @@
 name = "g360-signature"
 version = "1.1.0"
 description = "Componente de branding G360 para web (JS) y Flet (Python)"
-requires-python = ">=3.10"
+requires-python = ">=3.12"
 dependencies = [
     "flet>=0.85.0",
 ]
