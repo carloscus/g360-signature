@@ -11,18 +11,18 @@ Web component nativo (agnostico de frameworks) para branding G360 - Microherrami
 Un solo comando deja el repo listo y verifica que todo esté en verde:
 
 ```bash
-npm ci
-npm install
+uv sync
+uv run python -m compileall src
 ```
 
-- Stack: node (npm)
-- Tests: sin script de test
-- ⚠️ Sin verificación automática real: agregá un script `test` (Node) o tests con `pytest` para que el repo sea verificable.
+- Stack: python (uv)
+- Tests: sin tests (compileall)
+- ⚠️ Sin suite de tests: agregá tests de comportamiento con `pytest`; compileall solo detecta errores de sintaxis.
 
 ## Instalación
 
 ```bash
-npm ci
+uv sync
 ```
 
 
@@ -33,8 +33,8 @@ npm ci
 
 ## Convenciones
 
-- Los scripts de `package.json` son la interfaz del repo: agregar un comando nuevo es agregar un script.
-- Tests con Vitest/Jest junto al módulo (`*.test.js`).
+- Tests con `pytest` en `tests/`.
+- Dependencias con `uv` (`uv.lock` versionado).
 - Comentarios que expliquen el *por qué*, no el *qué*.
 
 ## Reglas de este repo
