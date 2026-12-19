@@ -9,7 +9,7 @@ Requisitos:
 """
 
 import flet as ft
-from g360_flet.g360_signature import G360Signature, g360_own, g360_powered, g360_footer
+from g360_flet.g360_signature import G360Signature, g360_footer, g360_own, g360_powered
 
 
 def main(page: ft.Page):

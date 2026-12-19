@@ -12,12 +12,11 @@ Un solo comando deja el repo listo y verifica que todo esté en verde:
 
 ```bash
 uv sync
-uv run python -m compileall src
+uv run pytest
 ```
 
 - Stack: python (uv)
-- Tests: sin tests (compileall)
-- ⚠️ Sin suite de tests: agregá tests de comportamiento con `pytest`; compileall solo detecta errores de sintaxis.
+- Tests: pytest en `tests/`
 
 ## Instalación
 
@@ -29,6 +28,7 @@ uv sync
 ## Estructura
 
 - `src/`
+- `tests/`
 - `g360_flet/`
 
 ## Convenciones

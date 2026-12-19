@@ -1,6 +1,6 @@
 {
   "name": "g360-signature",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Web component nativo agnóstico de frameworks para branding G360 - Isotipo (3 puntos + chevron) con soporte dark/light mode",
   "main": "index.js",
   "module": "index.js",

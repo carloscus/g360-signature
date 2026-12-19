@@ -28,8 +28,9 @@
 Web component nativo agnostico de frameworks para implementar el branding G360 en cualquier proyecto web. Incluye soporte para **Flet** (Python/Flutter) como widget reutilizable.
 
 **Tipo**: Web Component + Flet Widget
-**Compatibilidad**: Todos los frameworks web (Lit, Svelte, React, Vue, vanilla JS) + Flet (Python/Flutter)
+**Compatibilidad**: Todos los frameworks web (Lit, Svelte, React, Vue, vanilla JS) + Flet (Python/Flutter) >= 1.0
 **NPM**: https://www.npmjs.com/package/g360-signature
+**Version**: 1.2.0
 
 ---
 
@@ -161,7 +162,7 @@ def main(page: ft.Page):
         G360Signature(mode="powered", version="3.1"),
     )
 
-ft.app(target=main)
+ft.run(main)
 ```
 
 ### Funciones de conveniencia

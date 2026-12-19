@@ -1,11 +1,18 @@
 [project]
 name = "g360-signature"
-version = "1.1.0"
+version = "1.2.0"
 description = "Componente de branding G360 para web (JS) y Flet (Python)"
 requires-python = ">=3.12"
 dependencies = [
-    "flet>=0.85.0",
+    "flet>=1.0.0",
 ]
 
 [project.scripts]
 g360-demo = "flet_example:main"
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
