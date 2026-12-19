@@ -135,12 +135,39 @@ import 'g360-signature/index.js';
 </template>
 ```
 
+### Proyecto Vite / carpeta public/ (convencion G360)
+
+```bash
+# Copiar el JS del paquete instalado a public/
+cp node_modules/g360-signature/index.js public/g360-signature.js
+# o usar el CLI de G360:
+# g360 signature install
+```
+
+```html
+<script type="module" src="/g360-signature.js"></script>
+<g360-signature mode="powered" style="position: fixed; bottom: 16px; right: 16px;"></g360-signature>
+```
+
+### CDN (version fijada)
+
+```html
+<script type="module" src="https://unpkg.com/g360-signature@1.2.0/index.js"></script>
+<g360-signature mode="powered"></g360-signature>
+```
+
+> Nota: fijar la version (`@1.2.0`, nunca `@latest`) para builds reproducibles.
+> La instalacion npm/local es preferible al CDN.
+
+---
+
 ### TypeScript
 
 ```typescript
-import G360Signature from 'g360-signature';
+import 'g360-signature';
 
-// Los tipos se cargan automaticamente via index.d.ts
+// Import side-effect: el componente se registra como custom element.
+// Los tipos se cargan automaticamente via index.d.ts (no hay default export).
 const el = document.querySelector('g360-signature');
 el.mode = 'powered';
 el.version = '2.0';
@@ -281,8 +308,12 @@ python flet_example.py
 ### Publicar npm
 
 ```bash
+# Revisar que el tarball lleve los 7 archivos esperados (sin __pycache__)
+npm pack --dry-run
 npm login
 npm publish --access public
+# Confirmar version publicada
+npm view g360-signature version
 ```
 
 ---
